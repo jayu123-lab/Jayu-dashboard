@@ -1,0 +1,22 @@
+name: Actualizar datos JAYU
+on:
+  schedule:
+    - cron: "*/15 * * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python3 scripts/fetch_data.py
+      - name: Guardar si cambió
+        run: |
+          git config user.name "jayu-dashboard-bot"
+          git config user.email "actions@github.com"
+          git add data.json
+          git diff --cached --quiet || git commit -m "Actualizar datos macro"
+          git push
