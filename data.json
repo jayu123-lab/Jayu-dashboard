@@ -1,0 +1,1687 @@
+{
+ "updatedAt": "2026-12-15T13:41:39.917844+00:00",
+ "assets": [
+  {
+   "symbol": "MGC1!",
+   "name": "Oro micro",
+   "sourceSymbol": "MGC=F",
+   "currency": "USD",
+   "note": "Futuro COMEX",
+   "price": 3718.0,
+   "previousClose": 3689.6,
+   "changePct": 0.7697311361665246,
+   "dayHigh": 3734.7,
+   "dayLow": 3673.2,
+   "spark": [
+    3723.699951171875,
+    3721.699951171875,
+    3720.800048828125,
+    3723.699951171875,
+    3724.10009765625,
+    3722.300048828125,
+    3720.89990234375,
+    3720.10009765625,
+    3720.800048828125,
+    3721.0,
+    3719.800048828125,
+    3720.300048828125,
+    3726.10009765625,
+    3725.60009765625,
+    3725.699951171875,
+    3729.699951171875,
+    3729.300048828125,
+    3725.10009765625,
+    3727.10009765625,
+    3727.699951171875,
+    3723.89990234375,
+    3724.89990234375,
+    3723.60009765625,
+    3725.0,
+    3726.199951171875,
+    3723.199951171875,
+    3722.199951171875,
+    3726.60009765625,
+    3723.300048828125,
+    3721.5,
+    3722.10009765625,
+    3717.60009765625,
+    3715.89990234375,
+    3716.300048828125,
+    3716.60009765625,
+    3718.300048828125,
+    3719.10009765625,
+    3717.800048828125,
+    3718.800048828125,
+    3718.89990234375,
+    3720.5,
+    3721.300048828125,
+    3721.89990234375,
+    3722.60009765625,
+    3725.0,
+    3729.199951171875,
+    3729.300048828125,
+    3727.5,
+    3730.199951171875,
+    3729.89990234375,
+    3727.300048828125,
+    3729.60009765625,
+    3730.10009765625,
+    3730.199951171875,
+    3731.89990234375,
+    3728.699951171875,
+    3729.10009765625,
+    3722.89990234375,
+    3716.0,
+    3718.0
+   ],
+   "marketTime": 1797342024
+  },
+  {
+   "symbol": "GC1!",
+   "name": "Oro",
+   "sourceSymbol": "GC=F",
+   "currency": "USD",
+   "note": "Futuro COMEX",
+   "price": 3718.0,
+   "previousClose": 3689.6,
+   "changePct": 0.7697311361665246,
+   "dayHigh": 3734.5,
+   "dayLow": 3673.3,
+   "spark": [
+    3723.39990234375,
+    3721.60009765625,
+    3721.0,
+    3723.699951171875,
+    3723.89990234375,
+    3722.39990234375,
+    3720.800048828125,
+    3720.0,
+    3720.60009765625,
+    3721.0,
+    3719.699951171875,
+    3720.300048828125,
+    3726.10009765625,
+    3725.39990234375,
+    3725.800048828125,
+    3729.60009765625,
+    3728.800048828125,
+    3725.199951171875,
+    3727.10009765625,
+    3727.60009765625,
+    3723.89990234375,
+    3725.10009765625,
+    3723.60009765625,
+    3725.10009765625,
+    3726.199951171875,
+    3723.199951171875,
+    3722.39990234375,
+    3726.5,
+    3723.300048828125,
+    3721.60009765625,
+    3722.10009765625,
+    3717.800048828125,
+    3716.0,
+    3716.300048828125,
+    3716.39990234375,
+    3717.699951171875,
+    3719.0,
+    3718.300048828125,
+    3718.699951171875,
+    3719.0,
+    3720.39990234375,
+    3721.300048828125,
+    3722.10009765625,
+    3722.699951171875,
+    3724.89990234375,
+    3729.39990234375,
+    3729.10009765625,
+    3727.60009765625,
+    3730.39990234375,
+    3730.199951171875,
+    3727.199951171875,
+    3729.800048828125,
+    3730.10009765625,
+    3730.199951171875,
+    3732.10009765625,
+    3728.300048828125,
+    3729.300048828125,
+    3723.199951171875,
+    3716.10009765625,
+    3718.0
+   ],
+   "marketTime": 1797342023
+  },
+  {
+   "symbol": "NQ1!",
+   "name": "Mini Nasdaq 100",
+   "sourceSymbol": "NQ=F",
+   "currency": "USD",
+   "note": "Futuro CME e-mini",
+   "price": 26437.0,
+   "previousClose": 26260.75,
+   "changePct": 0.6711537180011995,
+   "dayHigh": 26579.0,
+   "dayLow": 26247.0,
+   "spark": [
+    26419.25,
+    26432.5,
+    26417.75,
+    26447.5,
+    26455.25,
+    26435.25,
+    26423.25,
+    26415.75,
+    26409.75,
+    26418.75,
+    26386.5,
+    26391.25,
+    26415.5,
+    26418.0,
+    26426.75,
+    26424.25,
+    26389.5,
+    26355.25,
+    26353.5,
+    26375.5,
+    26369.5,
+    26387.75,
+    26357.25,
+    26348.5,
+    26362.0,
+    26369.5,
+    26378.75,
+    26425.0,
+    26397.0,
+    26386.5,
+    26374.0,
+    26378.5,
+    26379.5,
+    26422.25,
+    26410.0,
+    26409.5,
+    26397.0,
+    26392.75,
+    26383.0,
+    26441.5,
+    26442.5,
+    26432.25,
+    26424.0,
+    26448.5,
+    26482.5,
+    26508.0,
+    26507.0,
+    26536.5,
+    26526.0,
+    26530.5,
+    26507.5,
+    26529.25,
+    26542.75,
+    26562.25,
+    26543.0,
+    26527.5,
+    26554.25,
+    26475.5,
+    26438.0,
+    26437.0
+   ],
+   "marketTime": 1797342024
+  },
+  {
+   "symbol": "ES1!",
+   "name": "Mini S&P 500",
+   "sourceSymbol": "ES=F",
+   "currency": "USD",
+   "note": "Futuro CME e-mini",
+   "price": 7090.0,
+   "previousClose": 7054.25,
+   "changePct": 0.5067866888755006,
+   "dayHigh": 7125.75,
+   "dayLow": 7058.75,
+   "spark": [
+    7096.75,
+    7099.25,
+    7096.75,
+    7103.5,
+    7102.75,
+    7100.0,
+    7097.5,
+    7096.5,
+    7095.5,
+    7097.0,
+    7090.0,
+    7091.25,
+    7095.5,
+    7095.5,
+    7098.25,
+    7096.75,
+    7089.5,
+    7082.75,
+    7081.75,
+    7086.25,
+    7084.75,
+    7087.75,
+    7081.0,
+    7080.0,
+    7081.75,
+    7082.75,
+    7085.5,
+    7093.5,
+    7089.0,
+    7086.0,
+    7084.25,
+    7084.5,
+    7085.0,
+    7093.0,
+    7090.5,
+    7090.0,
+    7086.75,
+    7086.5,
+    7084.0,
+    7094.5,
+    7096.25,
+    7095.5,
+    7093.0,
+    7097.25,
+    7102.75,
+    7107.75,
+    7107.25,
+    7111.0,
+    7108.75,
+    7112.0,
+    7108.25,
+    7112.75,
+    7114.0,
+    7115.75,
+    7109.75,
+    7106.0,
+    7112.75,
+    7096.5,
+    7090.0,
+    7090.0
+   ],
+   "marketTime": 1797342024
+  },
+  {
+   "symbol": "SPAIN35",
+   "name": "Spain 35",
+   "sourceSymbol": "^IBEX",
+   "currency": "EUR",
+   "note": "Índice IBEX 35 (referencia; futuro sin feed gratuito)",
+   "price": 18900.4,
+   "previousClose": 19018.4,
+   "changePct": -0.6204517730198124,
+   "dayHigh": 19061.4,
+   "dayLow": 18858.8,
+   "spark": [
+    19035.19921875,
+    19022.0,
+    19016.80078125,
+    19007.599609375,
+    19018.69921875,
+    19041.900390625,
+    19040.5,
+    19038.80078125,
+    19039.900390625,
+    19032.900390625,
+    19045.80078125,
+    19061.099609375,
+    19034.599609375,
+    19035.69921875,
+    19050.900390625,
+    19028.099609375,
+    19022.69921875,
+    19015.80078125,
+    19002.0,
+    18970.0,
+    18963.599609375,
+    18976.5,
+    18949.69921875,
+    18948.900390625,
+    18916.400390625,
+    18912.19921875,
+    18909.19921875,
+    18893.69921875,
+    18911.5,
+    18944.099609375,
+    18923.400390625,
+    18910.0,
+    18877.599609375,
+    18866.30078125,
+    18871.69921875,
+    18885.30078125,
+    18889.099609375,
+    18892.5,
+    18875.599609375,
+    18867.900390625,
+    18862.80078125,
+    18884.80078125,
+    18892.69921875,
+    18900.599609375,
+    18888.80078125,
+    18893.30078125,
+    18909.900390625,
+    18910.80078125,
+    18902.400390625,
+    18904.69921875,
+    18906.30078125,
+    18911.599609375,
+    18923.400390625,
+    18921.5,
+    18922.30078125,
+    18921.30078125,
+    18900.19921875,
+    18892.0,
+    18896.900390625,
+    18900.400390625
+   ],
+   "marketTime": 1797341190
+  },
+  {
+   "symbol": "DAX40",
+   "name": "DAX 40",
+   "sourceSymbol": "^GDAXI",
+   "currency": "EUR",
+   "note": "Índice DAX (referencia; futuro sin feed gratuito)",
+   "price": 25188.2,
+   "previousClose": 25358.32,
+   "changePct": -0.6708646314109097,
+   "dayHigh": 25345.38,
+   "dayLow": 25147.36,
+   "spark": [
+    25336.859375,
+    25314.470703125,
+    25289.73046875,
+    25279.2890625,
+    25277.529296875,
+    25306.080078125,
+    25315.4609375,
+    25302.9296875,
+    25301.009765625,
+    25288.5,
+    25305.400390625,
+    25331.400390625,
+    25305.3203125,
+    25316.5,
+    25328.810546875,
+    25305.25,
+    25299.08984375,
+    25270.669921875,
+    25256.16015625,
+    25221.9296875,
+    25231.33984375,
+    25240.3203125,
+    25221.119140625,
+    25230.7890625,
+    25180.91015625,
+    25174.51953125,
+    25173.830078125,
+    25163.470703125,
+    25186.94921875,
+    25222.0390625,
+    25204.869140625,
+    25194.76953125,
+    25172.779296875,
+    25160.94921875,
+    25160.76953125,
+    25183.599609375,
+    25187.330078125,
+    25192.830078125,
+    25168.529296875,
+    25170.619140625,
+    25164.869140625,
+    25199.919921875,
+    25206.359375,
+    25204.30078125,
+    25195.150390625,
+    25199.0703125,
+    25226.240234375,
+    25227.310546875,
+    25206.119140625,
+    25207.779296875,
+    25200.380859375,
+    25224.919921875,
+    25226.630859375,
+    25225.779296875,
+    25233.9609375,
+    25221.869140625,
+    25189.509765625,
+    25177.310546875,
+    25186.1796875,
+    25188.19921875
+   ],
+   "marketTime": 1797341199
+  }
+ ],
+ "events": [
+  {
+   "title": "CPI m/m",
+   "country": "CAD",
+   "date": "2026-12-14T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "-0.4%",
+   "previous": "0.2%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 47
+    },
+    {
+     "symbol": "DAX40",
+     "score": 47
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Median CPI y/y",
+   "country": "CAD",
+   "date": "2026-12-14T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "2.1%",
+   "previous": "2.0%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 47
+    },
+    {
+     "symbol": "DAX40",
+     "score": 47
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Trimmed CPI y/y",
+   "country": "CAD",
+   "date": "2026-12-14T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "1.9%",
+   "previous": "1.8%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 47
+    },
+    {
+     "symbol": "DAX40",
+     "score": 47
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Unemployment Rate",
+   "country": "GBP",
+   "date": "2026-12-15T02:00:00-05:00",
+   "impact": "High",
+   "forecast": "4.6%",
+   "previous": "4.6%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 73
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 67
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 60
+    },
+    {
+     "symbol": "GC1!",
+     "score": 60
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 53
+    },
+    {
+     "symbol": "ES1!",
+     "score": 50
+    }
+   ]
+  },
+  {
+   "title": "Average Earnings Index 3m/y",
+   "country": "GBP",
+   "date": "2026-12-15T02:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "3.4%",
+   "previous": "3.6%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 68
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 62
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 48
+    },
+    {
+     "symbol": "ES1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Core PPI m/m",
+   "country": "USD",
+   "date": "2026-12-15T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 99
+    },
+    {
+     "symbol": "GC1!",
+     "score": 99
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 97
+    },
+    {
+     "symbol": "ES1!",
+     "score": 93
+    },
+    {
+     "symbol": "DAX40",
+     "score": 67
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 60
+    }
+   ]
+  },
+  {
+   "title": "PPI m/m",
+   "country": "USD",
+   "date": "2026-12-15T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "-0.1%",
+   "previous": "0.3%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 99
+    },
+    {
+     "symbol": "GC1!",
+     "score": 99
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 97
+    },
+    {
+     "symbol": "ES1!",
+     "score": 93
+    },
+    {
+     "symbol": "DAX40",
+     "score": 67
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 60
+    }
+   ]
+  },
+  {
+   "title": "BOC Gov Macklem Speaks",
+   "country": "CAD",
+   "date": "2026-12-15T14:20:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 50
+    },
+    {
+     "symbol": "GC1!",
+     "score": 50
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 45
+    },
+    {
+     "symbol": "ES1!",
+     "score": 42
+    },
+    {
+     "symbol": "DAX40",
+     "score": 42
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 40
+    }
+   ]
+  },
+  {
+   "title": "CPI y/y",
+   "country": "GBP",
+   "date": "2026-12-16T02:00:00-05:00",
+   "impact": "High",
+   "forecast": "3.7%",
+   "previous": "3.6%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 73
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 67
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 60
+    },
+    {
+     "symbol": "GC1!",
+     "score": 60
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 53
+    },
+    {
+     "symbol": "ES1!",
+     "score": 50
+    }
+   ]
+  },
+  {
+   "title": "French Flash Manufacturing PMI",
+   "country": "EUR",
+   "date": "2026-12-16T03:15:00-05:00",
+   "impact": "Medium",
+   "forecast": "47.9",
+   "previous": "47.9",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 94
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 90
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 48
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 45
+    },
+    {
+     "symbol": "GC1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "French Flash Services PMI",
+   "country": "EUR",
+   "date": "2026-12-16T03:15:00-05:00",
+   "impact": "Medium",
+   "forecast": "48.1",
+   "previous": "46.6",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 94
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 90
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 48
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 45
+    },
+    {
+     "symbol": "GC1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "German Flash Manufacturing PMI",
+   "country": "EUR",
+   "date": "2026-12-16T03:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "54.8",
+   "previous": "55.0",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 94
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 90
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 48
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 45
+    },
+    {
+     "symbol": "GC1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "German Flash Services PMI",
+   "country": "EUR",
+   "date": "2026-12-16T03:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "54.6",
+   "previous": "54.0",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 94
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 90
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 48
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 45
+    },
+    {
+     "symbol": "GC1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Flash Manufacturing PMI",
+   "country": "GBP",
+   "date": "2026-12-16T04:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "52.9",
+   "previous": "52.7",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 68
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 62
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 48
+    },
+    {
+     "symbol": "ES1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Flash Services PMI",
+   "country": "GBP",
+   "date": "2026-12-16T04:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "53.0",
+   "previous": "52.0",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 68
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 62
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 48
+    },
+    {
+     "symbol": "ES1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Core Retail Sales m/m",
+   "country": "USD",
+   "date": "2026-12-16T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "-0.1%",
+   "previous": "0.6%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 95
+    },
+    {
+     "symbol": "GC1!",
+     "score": 95
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 92
+    },
+    {
+     "symbol": "ES1!",
+     "score": 88
+    },
+    {
+     "symbol": "DAX40",
+     "score": 62
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 55
+    }
+   ]
+  },
+  {
+   "title": "Retail Sales m/m",
+   "country": "USD",
+   "date": "2026-12-16T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "0.0%",
+   "previous": "0.2%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 95
+    },
+    {
+     "symbol": "GC1!",
+     "score": 95
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 92
+    },
+    {
+     "symbol": "ES1!",
+     "score": 88
+    },
+    {
+     "symbol": "DAX40",
+     "score": 62
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 55
+    }
+   ]
+  },
+  {
+   "title": "GDP q/q",
+   "country": "NZD",
+   "date": "2026-12-16T16:45:00-05:00",
+   "impact": "High",
+   "forecast": "0.5%",
+   "previous": "0.2%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 50
+    },
+    {
+     "symbol": "GC1!",
+     "score": 50
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 45
+    },
+    {
+     "symbol": "ES1!",
+     "score": 42
+    },
+    {
+     "symbol": "DAX40",
+     "score": 42
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 40
+    }
+   ]
+  },
+  {
+   "title": "Employment Change",
+   "country": "AUD",
+   "date": "2026-12-16T19:30:00-05:00",
+   "impact": "High",
+   "forecast": "23.0K",
+   "previous": "-43.5K",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 47
+    },
+    {
+     "symbol": "DAX40",
+     "score": 47
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Unemployment Rate",
+   "country": "AUD",
+   "date": "2026-12-16T19:30:00-05:00",
+   "impact": "High",
+   "forecast": "4.9%",
+   "previous": "4.9%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 47
+    },
+    {
+     "symbol": "DAX40",
+     "score": 47
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "EU Economic Summit",
+   "country": "EUR",
+   "date": "2026-12-17T06:15:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 94
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 90
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 48
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 45
+    },
+    {
+     "symbol": "GC1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Monetary Policy Summary",
+   "country": "GBP",
+   "date": "2026-12-17T07:00:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 68
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 62
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 48
+    },
+    {
+     "symbol": "ES1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "MPC Official Bank Rate Votes",
+   "country": "GBP",
+   "date": "2026-12-17T07:00:00-05:00",
+   "impact": "High",
+   "forecast": "5-0-4",
+   "previous": "9-0-0",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 68
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 62
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 48
+    },
+    {
+     "symbol": "ES1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Official Bank Rate",
+   "country": "GBP",
+   "date": "2026-12-17T07:00:00-05:00",
+   "impact": "High",
+   "forecast": "4.25%",
+   "previous": "4.00%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 68
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 62
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 48
+    },
+    {
+     "symbol": "ES1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Main Refinancing Rate",
+   "country": "EUR",
+   "date": "2026-12-17T08:15:00-05:00",
+   "impact": "High",
+   "forecast": "2.90%",
+   "previous": "2.65%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 94
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 90
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 48
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 45
+    },
+    {
+     "symbol": "GC1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Monetary Policy Statement",
+   "country": "EUR",
+   "date": "2026-12-17T08:15:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 94
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 90
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 48
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 45
+    },
+    {
+     "symbol": "GC1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Philly Fed Manufacturing Index",
+   "country": "USD",
+   "date": "2026-12-17T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "12.3",
+   "previous": "6.3",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 95
+    },
+    {
+     "symbol": "GC1!",
+     "score": 95
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 92
+    },
+    {
+     "symbol": "ES1!",
+     "score": 88
+    },
+    {
+     "symbol": "DAX40",
+     "score": 62
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 55
+    }
+   ]
+  },
+  {
+   "title": "ECB Press Conference",
+   "country": "EUR",
+   "date": "2026-12-17T08:45:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 99
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 95
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 55
+    },
+    {
+     "symbol": "ES1!",
+     "score": 53
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 50
+    },
+    {
+     "symbol": "GC1!",
+     "score": 50
+    }
+   ]
+  },
+  {
+   "title": "BOJ Policy Rate",
+   "country": "JPY",
+   "date": "2026-12-17T22:30:00-05:00",
+   "impact": "High",
+   "forecast": "<1.50%",
+   "previous": "<1.25%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 75
+    },
+    {
+     "symbol": "GC1!",
+     "score": 75
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 70
+    },
+    {
+     "symbol": "ES1!",
+     "score": 65
+    },
+    {
+     "symbol": "DAX40",
+     "score": 53
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 47
+    }
+   ]
+  },
+  {
+   "title": "Monetary Policy Statement",
+   "country": "JPY",
+   "date": "2026-12-17T22:30:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 70
+    },
+    {
+     "symbol": "GC1!",
+     "score": 70
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 65
+    },
+    {
+     "symbol": "ES1!",
+     "score": 60
+    },
+    {
+     "symbol": "DAX40",
+     "score": 48
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 42
+    }
+   ]
+  },
+  {
+   "title": "BOJ Press Conference",
+   "country": "JPY",
+   "date": "2026-12-18T01:30:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 75
+    },
+    {
+     "symbol": "GC1!",
+     "score": 75
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 70
+    },
+    {
+     "symbol": "ES1!",
+     "score": 65
+    },
+    {
+     "symbol": "DAX40",
+     "score": 53
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 47
+    }
+   ]
+  },
+  {
+   "title": "Retail Sales m/m",
+   "country": "GBP",
+   "date": "2026-12-18T02:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "-0.3%",
+   "previous": "0.7%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 68
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 62
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 55
+    },
+    {
+     "symbol": "GC1!",
+     "score": 55
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 48
+    },
+    {
+     "symbol": "ES1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "EU Economic Summit",
+   "country": "EUR",
+   "date": "2026-12-18T06:15:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "DAX40",
+     "score": 94
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 90
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 50
+    },
+    {
+     "symbol": "ES1!",
+     "score": 48
+    },
+    {
+     "symbol": "MGC1!",
+     "score": 45
+    },
+    {
+     "symbol": "GC1!",
+     "score": 45
+    }
+   ]
+  },
+  {
+   "title": "Revised UoM Consumer Sentiment",
+   "country": "USD",
+   "date": "2026-12-18T10:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "55.8",
+   "previous": "55.7",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 95
+    },
+    {
+     "symbol": "GC1!",
+     "score": 95
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 92
+    },
+    {
+     "symbol": "ES1!",
+     "score": 88
+    },
+    {
+     "symbol": "DAX40",
+     "score": 62
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 55
+    }
+   ]
+  },
+  {
+   "title": "Revised UoM Inflation Expectations",
+   "country": "USD",
+   "date": "2026-12-18T10:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "3.5%",
+   "actual": "",
+   "sensitivity": [
+    {
+     "symbol": "MGC1!",
+     "score": 99
+    },
+    {
+     "symbol": "GC1!",
+     "score": 99
+    },
+    {
+     "symbol": "NQ1!",
+     "score": 97
+    },
+    {
+     "symbol": "ES1!",
+     "score": 93
+    },
+    {
+     "symbol": "DAX40",
+     "score": 67
+    },
+    {
+     "symbol": "SPAIN35",
+     "score": 60
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "sources": [
+  "Yahoo Finance chart API (sin clave)",
+  "faireconomy/ForexFactory calendario semanal (sin clave)"
+ ]
+}

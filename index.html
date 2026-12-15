@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>JAYU Dashboard</title><meta name="theme-color" content="#0b0714">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="JAYU">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg"><link rel="apple-touch-icon" href="icons/icon.svg">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><div><div class="brand">JAYU CAPITAL LABS</div><h1>Dashboard macro</h1><p id="updated">Cargando datos…</p></div>
+<div class="actions"><button id="installBtn" hidden>Instalar</button><button id="notifyBtn">Notificaciones</button><button id="refreshBtn">Actualizar</button></div></header>
+<main>
+<section aria-label="Tus activos"><div class="sec"><h2>Tus activos</h2><span>futuros / referencia etiquetada</span></div><div id="assets" class="grid"></div></section>
+<section class="panel" id="nextPanel"><h2>Próxima noticia</h2><div id="next">Cargando…</div></section>
+<section class="panel"><h2>Qué está pasando</h2><p id="read">Cargando lectura…</p><p class="muted">Solo análisis macro, sin órdenes de trading.</p></section>
+<section class="panel"><div class="sec"><h2>Calendario de la semana</h2>
+<div class="filters"><button data-f="all" class="on">Todos</button><button data-f="High">Impacto alto</button><button data-f="USD">USD</button><button data-f="EUR">EUR</button><input id="q" type="search" placeholder="Buscar noticia"></div></div>
+<div id="events"></div></section>
+</main>
+<footer>Datos gratuitos sin claves: Yahoo Finance + calendario faireconomy/ForexFactory, actualizados por GitHub Actions cada 15 min en laborables y al abrir. Spain35/DAX40 usan índice de referencia porque su futuro no tiene feed gratuito.</footer>
+<script src="app.js"></script></body></html>
