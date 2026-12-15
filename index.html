@@ -6,15 +6,27 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg"><link rel="apple-touch-icon" href="icons/icon.svg">
 <link rel="stylesheet" href="styles.css"></head>
 <body>
-<header><div><div class="brand">JAYU CAPITAL LABS</div><h1>Dashboard macro</h1><p id="updated">Cargando datos…</p></div>
-<div class="actions"><button id="installBtn" hidden>Instalar</button><button id="notifyBtn">Notificaciones</button><button id="refreshBtn">Actualizar</button></div></header>
+<header><div><div class="brand">JAYU CAPITAL LABS</div><h1>Dashboard macro</h1><p id="updated">Cargando datos…</p></div></header>
 <main>
-<section aria-label="Tus activos"><div class="sec"><h2>Tus activos</h2><span>futuros / referencia etiquetada</span></div><div id="assets" class="grid"></div></section>
+<section class="panel fg" aria-label="Miedo y codicia">
+  <div class="sec"><h2>Miedo y codicia</h2><span class="muted">cripto · alternative.me</span></div>
+  <div id="fearGreed">Cargando medidor…</div>
+</section>
+<section aria-label="Tus activos">
+  <div class="sec"><h2>Tus activos</h2><button id="editBtn" class="bigbtn" type="button">✎ Editar activos</button></div>
+  <div id="assets" class="grid"></div>
+  <div id="editor" hidden></div>
+</section>
 <section class="panel" id="nextPanel"><h2>Próxima noticia</h2><div id="next">Cargando…</div></section>
 <section class="panel"><h2>Qué está pasando</h2><p id="read">Cargando lectura…</p><p class="muted">Solo análisis macro, sin órdenes de trading.</p></section>
 <section class="panel"><div class="sec"><h2>Calendario de la semana</h2>
 <div class="filters"><button data-f="all" class="on">Todos</button><button data-f="High">Impacto alto</button><button data-f="USD">USD</button><button data-f="EUR">EUR</button><input id="q" type="search" placeholder="Buscar noticia"></div></div>
 <div id="events"></div></section>
 </main>
-<footer>Datos gratuitos sin claves: Yahoo Finance + calendario faireconomy/ForexFactory, actualizados por GitHub Actions cada 15 min en laborables y al abrir. Spain35/DAX40 usan índice de referencia porque su futuro no tiene feed gratuito.</footer>
+<footer>Datos gratuitos sin claves: Yahoo Finance, alternative.me (miedo/codicia cripto) y calendario faireconomy/ForexFactory, actualizados por GitHub Actions cada 15 min en laborables y al abrir. Spain35/DAX40 y XAUUSD/XAGUSD usan referencia de índice/futuro porque el spot/futuro exacto no tiene feed gratuito. Tu selección de activos se guarda en este dispositivo.</footer>
+<nav class="actionbar" aria-label="Acciones">
+  <button id="installBtn" type="button">⬇ Instalar</button>
+  <button id="notifyBtn" type="button">🔔 Notificaciones</button>
+  <button id="refreshBtn" type="button">↻ Actualizar</button>
+</nav>
 <script src="app.js"></script></body></html>
