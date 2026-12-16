@@ -1,4 +1,4 @@
-const C='jayu-v2',F=['.','index.html','styles.css','app.js','manifest.webmanifest','icons/icon.svg','data.json'];
+const C='jayu-v3',F=['.','index.html','styles.css','app.js','manifest.webmanifest','icons/icon.svg','data.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);

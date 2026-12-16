@@ -2,6 +2,9 @@ const $=s=>document.querySelector(s);let DATA=null,filter='all',deferred=null,ed
 const LS='jayu-assets-v1';
 const fmt=(n,d=2)=>n==null?'—':Number(n).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
 const dec=a=>a.price==null?2:(Math.abs(a.price)>=1000?0:Math.abs(a.price)>=10?2:4);
+const eventWhen=value=>{const d=new Date(value);if(Number.isNaN(d.getTime()))return 'Fecha no disponible';
+ const parts={};new Intl.DateTimeFormat('es-ES',{timeZone:'Europe/Madrid',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).forEach(p=>{if(p.type!=='literal')parts[p.type]=p.value});
+ return `${parts.weekday.replace('.','')} ${parts.day} ${parts.month.replace('.','')} · ${parts.hour}:${parts.minute}`};
 function selected(){
   try{const s=JSON.parse(localStorage.getItem(LS));if(Array.isArray(s)&&s.length)return s}catch(e){}
   return (DATA.catalog||DATA.assets).filter(a=>a.default).map(a=>a.symbol);
@@ -69,7 +72,7 @@ function renderNext(){const e=nextEvent();if(!e){$('#next').textContent='Sin pr�
  const sens=e.sensitivity.filter(s=>sel.includes(s.symbol)).slice(0,3);
  const top=sens.length?sens:e.sensitivity.slice(0,3);
  $('#next').innerHTML=`<div class="count">en ${h}h ${m}m</div><p><span class="impact ${e.impact}">${e.impact==='High'?'ALTO':'MEDIO'}</span>
- <b>${e.country} · ${e.title}</b><br>${new Date(e.date).toLocaleString('es-ES',{timeZone:'Europe/Madrid',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})} CET
+ <b>${e.country} · ${e.title}</b><br>${eventWhen(e.date)} CET
  · Previsión ${e.forecast||'—'} · Anterior ${e.previous||'—'}</p>
  <p>Los que más reaccionarían de tus activos:</p>${top.map(s=>`<div>${s.symbol} <b>${s.score}</b><div class="bar"><i style="width:${s.score}%"></i></div></div>`).join('')}
  <button class="bigbtn" onclick="navigator.clipboard&&navigator.clipboard.writeText('${top.map(s=>s.symbol).join(', ')}')">Copiar símbolos</button>`}
@@ -82,10 +85,10 @@ function renderRead(){const m=bySymbol(),sel=selected().map(s=>m[s]).filter(a=>a
  if(btc)bits.push(`Bitcoin ${fmt(btc.changePct)}%`);
  $('#read').textContent=`Sesgo ${sel.length&&up>=Math.ceil(sel.length*2/3)?'constructivo':sel.length&&up<=Math.floor(sel.length/3)?'defensivo':'mixto'}: ${up} de ${sel.length} activos elegidos en verde${bits.length?'; '+bits.join(', ')+' marcan el pulso':''}. Si la próxima noticia sale caliente, presión probable en tipos/dólar y viento en contra para oro, cripto e índices USA; si sale fría, alivio transversal. Contrasta siempre precio y dólar antes de concluir.`}
 function renderEvents(){const q=$('#q').value.toLowerCase();const sel=selected();
- $('#events').innerHTML=DATA.events.filter(e=>(filter==='all'||e.impact===filter||e.country===filter)&&(!q||(e.title+e.country).toLowerCase().includes(q)))
+ $('#events').innerHTML=DATA.events.filter(e=>(filter==='all'||e.impact===filter||e.country===filter)&&(!q||`${e.title} ${e.country} ${eventWhen(e.date)}`.toLowerCase().includes(q)))
  .map(e=>{const mine=e.sensitivity.filter(s=>sel.includes(s.symbol)).slice(0,5);
   return `<details class="event"><summary><span class="impact ${e.impact}">${e.impact==='High'?'ALTO':'MEDIO'}</span>
- ${new Date(e.date).toLocaleString('es-ES',{timeZone:'Europe/Madrid',weekday:'short',hour:'2-digit',minute:'2-digit'})} · <b>${e.country} ${e.title}</b>
+ ${eventWhen(e.date)} · <b>${e.country} ${e.title}</b>
  · Prev ${e.forecast||'—'} · Ant ${e.previous||'—'}${e.actual?` · Real ${e.actual}`:''}</summary>
  <p>Sensibilidad en tus activos: ${mine.map(s=>`<span class="chip">${s.symbol} ${s.score}</span>`).join('')||'—'}</p>
  <p class="muted">Caliente: presión en tipos/divisa y riesgo para oro/cripto/índices según país. Frío: alivio y respiro. Solo macro, sin órdenes.</p></details>`}).join('')||'<p>Sin eventos con ese filtro.</p>'}
