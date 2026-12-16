@@ -98,12 +98,12 @@ async function load(notify=false){const r=await fetch('data.json?t='+Date.now(),
  renderFG();renderAssets();renderNext();renderRead();renderEvents();
  if(notify&&changed&&'Notification' in window&&Notification.permission==='granted')new Notification('JAYU Dashboard actualizado',{body:'Datos macro y precios renovados.'});}
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{filter=b.dataset.f;document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));renderEvents()});
-$('#q').oninput=renderEvents;$('#refreshBtn').onclick=()=>load(true);
+$('#q').oninput=renderEvents;$('#refreshBtn').onclick=async()=>{try{if('serviceWorker' in navigator){const r=await navigator.serviceWorker.getRegistration();if(r)await r.update()}}catch(e){} location.reload()};
 $('#editBtn').onclick=()=>{editing=!editing;$('#editor').hidden=!editing;$('#editBtn').textContent=editing?'✕ Cerrar editor':'✎ Editar activos';if(editing){renderEditor();$('#editor').scrollIntoView({behavior:'smooth',block:'start'})}};
 $('#notifyBtn').onclick=async()=>{if(!('Notification' in window))return alert('Este navegador no permite notificaciones aquí. En iPhone, añade primero el dashboard a la pantalla de inicio y ábrelo desde ahí.');
  const p=await Notification.requestPermission();alert(p==='granted'?'Notificaciones activadas con la app abierta/en segundo plano donde el navegador lo permita.':'Permiso no concedido.')};
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
 $('#installBtn').onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice;deferred=null}
  else alert('Para instalar: en iPhone Safari → Compartir → Añadir a pantalla de inicio. En PC Chrome/Edge → icono de instalar en la barra de direcciones.')};
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+if('serviceWorker' in navigator){let reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!reloaded&&sessionStorage.getItem('jayu-sw-v4')){reloaded=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});sessionStorage.setItem('jayu-sw-v4','1')}
 load();setInterval(()=>load(true),5*60*1000);setInterval(()=>{if(DATA)renderNext()},60000);
